@@ -1,0 +1,11 @@
+# R package dependencies for the Guangxi karst cave metagenomics analysis.
+
+# CRAN packages:
+vegan        2.6-10
+ape          5.8-1
+picante      1.8.2
+randomForest
+ggplot2
+
+# Install (from CRAN):
+# install.packages(c("vegan", "ape", "picante", "randomForest", "ggplot2"))

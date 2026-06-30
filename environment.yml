@@ -1,0 +1,30 @@
+# Conda environment for the Guangxi karst cave metagenomics analysis.
+
+name: cave_meta
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  # --- Python analysis stack ---
+  - pandas>=1.5
+  - numpy>=1.23
+  - scipy>=1.9
+  - scikit-learn
+  - matplotlib>=3.6
+  - seaborn>=0.12
+  - statsmodels>=0.13
+  - networkx>=2.8
+  - matplotlib-venn>=0.11
+  - openpyxl>=3.0
+  - cartopy>=0.21
+  - pip
+  - pip:
+      - scikit-bio
+  # --- R statistical stack (R 4.5.2) ---
+  - r-base=4.5.2
+  - r-vegan=2.6_10
+  - r-ape=5.8_1
+  - r-picante=1.8.2
+  - r-randomforest
+  - r-ggplot2

@@ -1,0 +1,14 @@
+# Python dependencies for the Guangxi karst cave metagenomics analysis.
+
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+scikit-learn
+scikit-bio
+matplotlib>=3.6
+seaborn>=0.12
+statsmodels>=0.13
+networkx>=2.8
+matplotlib-venn>=0.11
+openpyxl>=3.0
+cartopy>=0.21
